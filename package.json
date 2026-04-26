@@ -1,0 +1,12 @@
+{
+  "name": "codex-checker",
+  "version": "1.0.0",
+  "description": "Local checker for OpenAI-style base URLs, API keys, and real model usability.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js",
+    "check": "node --check server.js"
+  }
+}
